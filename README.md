@@ -25,8 +25,6 @@
 
 - 🔭 Currently working on [AI-Powered Resume Analyzer](https://github.com/sattunithin73/Resume-Analyzer)
 
-- 🌱 Currently learning **Generative AI, RAG, System Design, Docker and Cloud Technologies**
-
 - 🤖 Interested in **LLM Integration, AI-Powered Applications and Backend Development**
 
 - 👯 Looking to collaborate on **Open Source Python, Django and Generative AI Projects**
@@ -82,7 +80,7 @@
 #### 💻 Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,js,java,c,cpp" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=python,js,java,sql" alt="Programming Languages"/>
 </p>
 
 #### 🎨 Frontend Development
@@ -130,12 +128,11 @@
 #### ☁️ Cloud and Deployment
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=azure,aws,docker,vercel" alt="Cloud and Deployment"/>
+<img src="https://skillicons.dev/icons?i=azure,aws,vercel" alt="Cloud and Deployment"/>
 </p>
 
 <p align="left">
 <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
-<img src="https://img.shields.io/badge/Neon-00E699?style=for-the-badge&logo=postgresql&logoColor=black" alt="Neon"/>
 </p>
 
 #### 🔧 Developer Tools
